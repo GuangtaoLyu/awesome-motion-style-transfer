@@ -2083,6 +2083,39 @@
    "added": "2026-11-09"
   },
   {
+   "title": "Volumetric Temporal Texture for Smoke Stylization using Dynamic Radiance Fields",
+   "authors": [
+    "Dong-Qing Wang",
+    "Ehsan Pajouheshgar",
+    "Yi-Tao Xu",
+    "Tong Zhang",
+    "S. Süsstrunk"
+   ],
+   "year": 2025,
+   "venue": "British Machine Vision Conference",
+   "url": "https://www.semanticscholar.org/paper/ab19ed915ea322dec8b2a6e3fff64df304fcbd68",
+   "arxiv_id": null,
+   "source": "s2",
+   "category": "Motion Style Transfer",
+   "added": "2026-12-15"
+  },
+  {
+   "title": "Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization",
+   "authors": [
+    "Chang-Min Lee",
+    "Hyeonho Na",
+    "Kwan Yun",
+    "Jun-yong Noh"
+   ],
+   "year": 2026,
+   "venue": "",
+   "url": "https://www.semanticscholar.org/paper/3267ab3ad453793a2d39cf402558d082315ae3b1",
+   "arxiv_id": "2612.14733",
+   "source": "s2",
+   "category": "Motion Style Transfer",
+   "added": "2026-12-15"
+  },
+  {
    "title": "SiGnature: Explicit Motion Diffusion for Stylized Semantic Gesture",
    "authors": [
     "A. Rosenthal",
